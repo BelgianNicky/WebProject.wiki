@@ -24,7 +24,7 @@
 * **R11** <br/>
    * [Liens du projet](Liens-du-projet-(site,-trello,-timesheet,-etc…)) <br/>
 * **R12** <br/>
-   * [<s>Les documents préparés pour chaque coaching (fil directeur présentation préprée + résumé avancement)</s>](description-du-projet-(client,-besoin)) <br/>
+   * [<s>Les documents préparés pour chaque coaching (fil directeur présentation préprée + résumé avancement)</s>] <br/>
 * **R13** <br/>
    * [description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R14** <br/>
