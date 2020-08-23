@@ -1,5 +1,5 @@
 1. <br/>
-   1.1 [description du projet](description) <br/>
+   1.1 [description du projet](description)
 R2. **Rapports** <br/>
    2.1 [Mission 3](Mission-3) <br/>
    2.2 [Commentaire feedback mission 3](feedback) <br/>
