@@ -30,15 +30,15 @@ R7. **VoIP** <br/>
    6.2 [Configuration](Configuration-voip) <br/>
    6.3 [Maintenance](Maintenance-voip) <br/>
    6.4 [Monitoring](Monitoring-voip) <br/>
-R8.
-R9.
-R10.
-R11.
-R12.
-R13.
-R14.
-R15.
-R16.
-R17.
-R18.
-R19.
+R8.<br/>
+R9.<br/>
+R10.<br/>
+R11.<br/>
+R12.<br/>
+R13.<br/>
+R14.<br/>
+R15.<br/>
+R16.<br/>
+R17.<br/>
+R18.<br/>
+R19.<br/>
