@@ -1,5 +1,5 @@
 R1. **Schémas** <br/>
-   1.1 [Schéma Réseau Woodytoys](https://github.com/SaitamEPHEC/AdminReseau/wiki/Sch%C3%A9ma-R%C3%A9seau-Woodytoys) <br/>
+   1.1 [description du projet (client, besoin)](description du projet (client, besoin)) <br/>
    1.2 [Schéma Prototype](https://github.com/SaitamEPHEC/AdminReseau/wiki/Sch%C3%A9ma-Prototype) <br/>
 R2. **Rapports** <br/>
    2.1 [Mission 3](Mission-3) <br/>
@@ -31,6 +31,15 @@ R7. **VoIP** <br/>
    6.2 [Configuration](Configuration-voip) <br/>
    6.3 [Maintenance](Maintenance-voip) <br/>
    6.4 [Monitoring](Monitoring-voip) <br/>
-R7.
-R7.
-R7.
+R8.
+R9.
+R10.
+R11.
+R12.
+R13.
+R14.
+R15.
+R16.
+R17.
+R18.
+R19.
