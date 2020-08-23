@@ -2,7 +2,6 @@
    * [Description du projet](Description-du-projet) <br/>
 * **R2** <br/>
    * [User Stories](User-Stories) <br/>
-   * [Technical Tasks](Technical-Tasks) <br/>
 * **R3** <br/>
    * [Justification du choix Front end](Justification-du-choix-Front-end) <br/>
 * **R4** <br/>
