@@ -1,4 +1,5 @@
-R1. **[description du projet (client, besoin)](description)** <br/>
+**R1.** 
+   1.1 [description du projet (client, besoin)](description) <br/>
 R2. **Rapports** <br/>
    2.1 [Mission 3](Mission-3) <br/>
    2.2 [Commentaire feedback mission 3](feedback) <br/>
