@@ -1,8 +1,8 @@
 * **R1** <br/>
-   * [Description du projet](description-du-projet-(client,-besoin)) <br/>
+  * [Description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R2** <br/>
-   * [User Stories](User-Stories) <br/>
-   * [Technical Tasks](Technical-Tasks) <br/>
+  * [User Stories](User-Stories) <br/>
+  * [Technical Tasks](Technical-Tasks) <br/>
 * **R3** <br/>
    * [Justification du choix front end](Justification-du-choix-front-end) <br/>
 * **R4** <br/>
