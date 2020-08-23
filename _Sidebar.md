@@ -1,5 +1,5 @@
 * **R1** <br/>
-   * [Description du projet](Description-du-projet-(client,-besoin)) <br/>
+   * [Description du projet](Description-du-projet) <br/>
 * **R2** <br/>
    * [User Stories](User-Stories) <br/>
    * [Technical Tasks](Technical-Tasks) <br/>
