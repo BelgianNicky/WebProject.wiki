@@ -2,13 +2,15 @@
    * [Description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R2** <br/>
    * [User Stories](User-Stories) <br/>
-* [Technical Tasks](Technical-Tasks) <br/>
-   * **R3** <br/>
-   * [Justification du choix front end](Justification-du-choix-front-end) <br/>
+   * [Technical Tasks](Technical-Tasks) <br/>
+* **R3** <br/>
+   * [Justification du choix Front end](Justification-du-choix-Front-end) <br/>
 * **R4** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Justification du choix Back end](Justification-du-choix-Back-end) <br/>
 * **R5** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Présentation de l'architecture](Présentation-de-l'architecture) <br/>
+   * [Fonctionnement du site](Fonctionnement-du-site) <br/>
+   * [Techniques de déploiement](Techniques-de-déploiement) <br/>
 * **R6** <br/>
    * [description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R7** <br/>
