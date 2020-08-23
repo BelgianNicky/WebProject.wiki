@@ -26,16 +26,18 @@
 * **R12** <br/>
    * <s>Documents coachings </s> <br/>
 * **R13** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Présentation tests unitaires (fonctionnement, test coverage, ...)](Présentation-tests-unitaires-(fonctionnement,-test-coverage,-...)) <br/>
+   * [Présentation tests d'intégration](Présentation-tests-d'intégration) <br/>
+   * [Présentation tests end to end](Présentation-tests-end-to-end) <br/>
 * **R14** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Présentation aspects sécurité](Présentation-aspects-sécurité,-avec-petite-analyse-de-sécurité) <br/>
 * **R15** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Présentation aspects de mise en valeur du projet](Présentation-aspects-de-mise-en-valeur-du-projet) <br/>
 * **R16** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Références des sites utilisés pour nous aider](Références-des-sites-utilisés-pour-nous-aider) <br/>
 * **R17** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Résumé des interactions avec le client](Résumé-des-interactions-avec-le-client) <br/>
 * **R18** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Gestion du projet](Gestion-du-projet) <br/>
 * **R19** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/
+   * [Résumé de l'implication + conclusion personnelle de Mathias Gassmann](Résumé-de-l'implication-+-conclusion-personnelle-de-Mathias-Gassmann) <br/
