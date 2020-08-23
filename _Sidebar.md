@@ -41,3 +41,5 @@
    * [Gestion du projet](Gestion-du-projet) <br/>
 * **R19** <br/>
    * [Résumé de l'implication + conclusion personnelle de Mathias Gassmann](Résumé-de-l'implication-+-conclusion-personnelle-de-Mathias-Gassmann) <br/
+   * [Résumé de l'implication + conclusion personnelle de Nicky Riat](Résumé-de-l'implication-+-conclusion-personnelle-de-Nicky-Riat) <br/
+   * [Résumé de l'implication + conclusion personnelle de Maximilien Lambert](Résumé-de-l'implication-+-conclusion-personnelle-de-Maximilien-Lambert)<br/
