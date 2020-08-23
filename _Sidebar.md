@@ -1,7 +1,7 @@
 * **R1** <br/>
    * [description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R2** <br/>
-   * [user stories]() <br/>
+   * [user stories](a) <br/>
 * **R3** <br/>
    * [description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R4** <br/>
