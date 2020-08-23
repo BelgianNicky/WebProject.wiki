@@ -12,19 +12,19 @@
    * [Fonctionnement du site](Fonctionnement-du-site) <br/>
    * [Techniques de déploiement](Techniques-de-déploiement) <br/>
 * **R6** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Diagramme de classes](Diagramme-de-classes) <br/>
 * **R7** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Justification du choix DB](Justification-du-choix-DB) <br/>
 * **R8** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Diagramme DB](Diagramme-DB) <br/>
 * **R9** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Documentation API Rest](Documentation-API-Rest) <br/>
 * **R10** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Manuel d'installation](Manuel-d'installation) <br/>
 * **R11** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [Liens du projet](Liens-du-projet-(site,-trello,-timesheet,-etc…)) <br/>
 * **R12** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [<s>Les documents préparés pour chaque coaching (fil directeur présentation préprée + résumé avancement)</s>](description-du-projet-(client,-besoin)) <br/>
 * **R13** <br/>
    * [description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R14** <br/>
@@ -38,4 +38,4 @@
 * **R18** <br/>
    * [description du projet](description-du-projet-(client,-besoin)) <br/>
 * **R19** <br/>
-   * [description du projet](description-du-projet-(client,-besoin)) <br/>
+   * [description du projet](description-du-projet-(client,-besoin)) <br/
