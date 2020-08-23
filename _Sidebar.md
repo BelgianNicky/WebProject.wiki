@@ -1,5 +1,5 @@
 * **R1** <br/>
-   * [description du projet](description du projet (client,besoin)) <br/>
+   * [description du projet](description du projet) <br/>
 
 
 
