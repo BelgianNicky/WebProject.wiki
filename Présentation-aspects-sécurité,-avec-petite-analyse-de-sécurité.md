@@ -6,7 +6,7 @@ Aspects de sécurité mis en place dans notre projet :
   * Désactivation de l'authentification par mot de passe
   * Activation de l'authentification par clé publique
   * Mise en place d'un Firewall (UFW) sur le VPS hébergeant notre application web. Seul les ports liés aux services mises en place sur notre VPS sont ouverts : 
-    * **22:** Permet d'accéder au serveur via SSH
+    * **22 :** Permet d'accéder au serveur via SSH
     * **3306 : ** Permet d'accéder à notre base de données
     * **3000 : ** Permet d'accéder à notre serveur web API
     * **80 : ** Permet d'accéder à notre application web (**Logistick.be**)
