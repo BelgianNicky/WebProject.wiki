@@ -1,5 +1,5 @@
 ## Users
-* GET http://51.210.149.38:3000/api/users/:id
+### GET http://51.210.149.38:3000/api/users/:id
   * _Description_ : Permet de récupérer les données d'un utilisateur sur base de son id
   * _Valeurs d'entrées_ : 
     * **Un paramètre** : l'id de l'utilisateur recherché 
