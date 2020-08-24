@@ -29,7 +29,7 @@
   * _Valeurs de sortie_ : 
     * **Un objet Json** contenant :
        * SOIT **{ "boolean": true }** si l'utilisateur a pu être créé et sauvegardé correctement
-       * SOIT **:{ "error": "username already exists", "boolean": false }** si l'utilisateur n'a pas pu être créé car le username existe déjà dans la DB
+       * SOIT **{ "error": "username already exists", "boolean": false }** si l'utilisateur n'a pas pu être créé car le username existe déjà dans la DB
        * SOIT **{ "error": "email already exists", "boolean": false }** si l'utilisateur n'a pas pu être créé car l'email existe déjà dans la DB
     * **Exemple** : 
 ![Permet de créer un nouvel utilisateur (SORTIE)](https://user-images.githubusercontent.com/43479118/91098381-a7397c00-e661-11ea-9d87-de098222fa59.png)
