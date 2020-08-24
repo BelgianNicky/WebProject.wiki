@@ -18,7 +18,7 @@
        * **"boolean": true** si la paire username/password renseigné existe dans la DB
        * **"boolean": false** si la paire username/password renseigné n'existe pas dans la DB
     * **Exemple** : 
-![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91097068-59bc0f80-e65f-11ea-8fa8-4428d66480be.png)
+![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91097068-59bc0f80-e65f-11ea-8fa8-4428d66480be.png) </br>
 ## Panier
 
 
