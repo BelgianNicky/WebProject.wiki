@@ -27,10 +27,11 @@ Voici une liste exhaustive des tests réalisés :
   * Ajouter un produit au panier d'un utilisateur :
     * !!! A COMPLETER MAXIMILIEN A COMPLETER !!!
   * Supprimer un produit du panier d'un utilisateur :
-    * _Valeurs entrées_ : données passées dans le body avec : "panierId" : 1, "produitId" : 1
+    * _Valeurs entrées_ : query dans l'url : panierId=1&produitId=1
     * _1er test_ : **TRUE** car le status code vaut 200
     * _2ème test_ : **FALSE** car le produit n'a pas été mis à jour dans le panier de l'utilisateur (donc soit erreur, soit supprimé)
     * _3ème test_ : **TRUE** car le produit a été supprimé du panier de l'utilisateur (=> il ne restait plus qu'une quantité de ce produit dans le panier)
+![Supprimer un produit du panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91068872-2ebcc600-e635-11ea-9405-56f6ac25a09c.png)
   * Récupérer tous les produits lié au panier d'un utilisateur :
     * _Valeurs entrées_ : données passées dans le body avec : "panierId" : 1, "produitId" : 1
     * _1er test_ : **TRUE** car le status code vaut 200
