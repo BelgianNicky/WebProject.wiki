@@ -16,8 +16,8 @@
     * **Exemple** : http://localhost:8080/api/users?username=Mathias&password=Mathias123
   * _Valeurs de sortie_ : 
     * **Un objet Json** reprenant le résultat du test :
-       * **"data": { _user_ }, "boolean": true** si la paire username/password renseigné existe dans la DB. L'utilisateur est renvoyé pour pouvoir utiliser ses informations dans la session
-       * **"boolean": false** si la paire username/password renseigné n'existe pas dans la DB
+       * **{ "data": { _user_ }, "boolean": true }** si la paire username/password renseigné existe dans la DB. L'utilisateur est renvoyé pour pouvoir utiliser ses informations dans la session
+       * **{ "boolean": false }** si la paire username/password renseigné n'existe pas dans la DB
     * **Exemple** : 
 ![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91097068-59bc0f80-e65f-11ea-8fa8-4428d66480be.png)
 
