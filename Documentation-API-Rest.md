@@ -1,5 +1,6 @@
 ## Users
-* GET http://localhost:8080/api/users/1 
+* GET http://localhost:8080/api/users/:id
+"a"dazda
 * azezae
 
 ## Panier
