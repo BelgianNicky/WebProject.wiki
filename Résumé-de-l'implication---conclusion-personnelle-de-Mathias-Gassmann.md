@@ -1,4 +1,4 @@
-Prénom : Mathias, Nom : Gassmann
+Prénom : **Mathias**, Nom : **Gassmann**
 
 * **Tâches réalisées  :** 
   * Au début du projet, nous avions décidé d'assigner le partie Front-End à moi et Nicky Riat, et la partie Back-end à Maximilien Lambert. J'ai donc commencé par suivre un cours de Vue.js pour me familiariser avec le langage. Suite à cela, je me suis occupé du design de la page d'accueil du site, du catalogue et de la barre de navigation. 
