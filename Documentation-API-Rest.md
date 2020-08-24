@@ -1,4 +1,4 @@
-## Users
+# Users
 ### GET http://51.210.149.38:3000/api/users/:id
   * _Description_ : Permet de récupérer les données d'un utilisateur sur base de son id
   * _Valeurs d'entrées_ : 
@@ -34,7 +34,7 @@
     * **Exemple** : 
 ![Permet de créer un nouvel utilisateur (SORTIE)](https://user-images.githubusercontent.com/43479118/91098381-a7397c00-e661-11ea-9d87-de098222fa59.png)
 
-## Panier
+# Panier
 ### GET http://51.210.149.38:3000/api/panier/:id
   * _Description_ : Permet de récupérer le panier d'un utilisateur sur base de son id de panier
   * _Valeurs d'entrées_ : 
@@ -45,7 +45,7 @@
     * **Exemple** : 
 ![Permet de récupérer le panier d'un utilisateur sur base de son id de panier](https://user-images.githubusercontent.com/43479118/91099421-8eca6100-e663-11ea-9129-04004f807209.png)
 
-## Pani_Prod
+# Pani_Prod
 
 
 !! A COMPLETER (Maximilien) !! 
