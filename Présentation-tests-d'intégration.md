@@ -25,7 +25,7 @@ Voici une liste exhaustive des tests réalisés :
 
 * Modèle **Pani_Prod** (table intermédiaire entre Panier et Produit) :
   * Ajouter un produit au panier d'un utilisateur :
-    * !!! A COMPLETER MAXIMILIEN A COMPLETER !!!
+    * !!! A COMPLETER MAXIMILIEN !!!
   * Supprimer un produit du panier d'un utilisateur :
     * _Valeurs entrées_ : query dans l'url : panierId=1&produitId=1 (et il ne reste qu'une seule quantité de ce produit dans le panier de l'utilisateur)
     * _1er test_ : **TRUE** car le status code vaut 200
