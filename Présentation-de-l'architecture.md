@@ -2,7 +2,7 @@ Voici un schéma représentant l'architecture de notre application Web :
 
 ![architecture](https://user-images.githubusercontent.com/43479118/91049526-99620780-e61d-11ea-9a1b-016038202e91.png)
 
-* Nous voyons dans ce schéma que nous utilisons : 
+Nous voyons dans ce schéma que nous utilisons : 
    * **Vue.js** comme langage front-end
    * **Vue Router** pour naviguer entre les pages du site
    * **Axios** comme client HTTP pour communiquer avec nos RESTful APIs
