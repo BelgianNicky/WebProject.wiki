@@ -10,3 +10,5 @@ Aspects de sécurité mis en place dans notre projet :
     * **3306 :** Permet d'accéder à notre base de données 
     * **3000 :** Permet d'accéder à notre serveur web API  
     * **80 :** Permet d'accéder à notre application web (**Logistick.be**)
+
+!! A COMPLETER !! 
