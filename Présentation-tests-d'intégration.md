@@ -7,7 +7,7 @@ Voici une liste exhaustive des tests réalisés :
     <ol>
       <li>Récupérer un utilisateur sur base de son id</li>
 
-![Récupérer_un_utilisateur_sur_base_de_son_id](https://user-images.githubusercontent.com/43479118/91056612-7daf2f00-e626-11ea-8b64-f536f4a56a52.png)
+![Récupérer un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91056748-a1727500-e626-11ea-8007-fa59120dacc0.png)
 
       <li>azeaz</li>
     </ol>
