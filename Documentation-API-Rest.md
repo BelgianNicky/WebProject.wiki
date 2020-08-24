@@ -19,7 +19,7 @@
        * **{ "data": { _user_ }, "boolean": true }** si la paire username/password renseigné existe dans la DB. L'utilisateur est renvoyé pour pouvoir utiliser ses informations dans la session
        * **{ "boolean": false }** si la paire username/password renseigné n'existe pas dans la DB
     * **Exemple** : 
-![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91097068-59bc0f80-e65f-11ea-8fa8-4428d66480be.png)
+![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91098797-6a21b980-e662-11ea-92f6-e05b5d875b94.png)
 
 * POST http://localhost:8080/api/users
   * _Description_ : Permet de créer un nouvel utilisateur en vérifiant que le username et l'email n'existe pas déjà dans la DB
