@@ -46,6 +46,27 @@
 ![Permet de récupérer le panier d'un utilisateur sur base de son id de panier](https://user-images.githubusercontent.com/43479118/91099421-8eca6100-e663-11ea-9129-04004f807209.png)
 
 # Pani_Prod
+### GET http://51.210.149.38:3000/api/pani_prod/:id
+  * _Description_ : Permet de récupérer tous les produits liés au panier d'un utilisateur
+  * _Valeurs d'entrées_ : 
+    * **Un paramètre** : l'id du panier contenant les produits 
+    * **Exemple** : http://51.210.149.38:3000/api/pani_prod/1
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** reprenant les produits du panier dont l'id panier est passé en paramètre
+    * **Exemple** : 
+![Permet de récupérer tous les produits liés au panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91100328-457b1100-e665-11ea-9bb5-7210092f86a1.png)
 
+### DELETE http://51.210.149.38:3000/api/pani_prod
+  * _Description_ : Permet de supprimer un produit du panier d'un utilisateur
+  * _Valeurs d'entrées_ : 
+    * **Une query de 2 éléments** : l'id du panier et l'id du produit à supprimer du panier
+    * **Exemple** : http://51.210.149.38:3000/api/pani_prod?panierId=1&produitId=1
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** avec un message contenant : 
+       * SOIT **"Pani_prod was updated successfully."** : l'enregistrement lié à la paire panierId/produitId a été mise à jour (la quantité a été décrémentée de 1 et le montant total a été diminuée de 1 fois sa valeur unitaire)  
+       * SOIT **"Produit was deleted successfully from Panier!"** : l'enregistrement lié à la paire panierId/produitId a été supprimé de la table pani_prod (car la quantité était à 1)
+       * SOIT **"Cannot read property 'produitId' of null"** : il n'y a plus d'enregistrement lié à la paire panierId/produitId et aucune action n'est entreprise. 
+    * **Exemple** : 
+![Permet de supprimer un produit du panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91101345-22516100-e667-11ea-912c-042f5f7f9489.png)
 
 !! A COMPLETER (Maximilien) !! 
