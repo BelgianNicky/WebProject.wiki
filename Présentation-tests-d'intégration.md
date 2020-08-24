@@ -4,9 +4,16 @@ Voici une liste exhaustive des tests réalisés :
 
 * Modèle **Users** :
   * Récupérer un utilisateur sur base de son id :
-    * test
+    * _Valeurs entrées_ : paramètre dans l'url : id = 1
+    * _1er test_ : **TRUE** car le status code vaut 200
+    * _2ème test_ : **TRUE** car l'utilisateur avec l'id 1 est renvoyé
 ![Récupérer un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91057801-ff538c80-e627-11ea-8450-b69e514eef9a.png)
   * Tester que les identifiants envoyés son corrects :
+    * _Valeurs entrées_ : query dans l'url : ?username=Mathias&password=Mathias123
+    * _1er test_ : **TRUE** car le status code vaut 200
+    * _2ème test_ : **TRUE** car les identifiants spécifiés en entrée sont présents dans la BDD
+    * _3ème test_ : **FALSE** car le username existe dans la BDD (permet de savoir si le problème vient du username)
+    * _4ème test_ : **FALSE** car le password correspondant au username existe dans la BDD (permet de savoir si le problème vient du password)
 ![Tester que les identifiants envoyés son corrects](https://user-images.githubusercontent.com/43479118/91058016-417cce00-e628-11ea-8587-d62146851c83.png)
   * Créer un nouvel utilisateur :
 ![Créer un nouvel utilisateur](https://user-images.githubusercontent.com/43479118/91058031-46da1880-e628-11ea-8282-ad3a47dbd0e1.png)
