@@ -6,7 +6,8 @@ Voici une liste exhaustive des tests réalisés :
   <li>Modèle **Users** :
     <ol>
       <li>Récupérer un utilisateur sur base de son id</li>
-![Récupérer un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91056301-198c6b00-e626-11ea-8427-bc11a8d3923b.png)
+![Récupérer_un_utilisateur_sur_base_de_son_id](https://user-images.githubusercontent.com/43479118/91056394-36c13980-e626-11ea-9c49-de49db651c19.png)
+
       <li>azeaz</li>
     </ol>
   </li>
