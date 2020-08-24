@@ -9,7 +9,7 @@ Voici une liste exhaustive des tests réalisés :
     * _2ème test_ : **TRUE** car l'utilisateur avec l'id 1 est renvoyé
 ![Récupérer un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91057801-ff538c80-e627-11ea-8450-b69e514eef9a.png)
   * Tester que les identifiants envoyés son corrects :
-    * _Valeurs entrées_ : query dans l'url : ?username=Mathias&password=Mathias123
+    * _Valeurs entrées_ : query dans l'url : username=Mathias&password=Mathias123
     * _1er test_ : **TRUE** car le status code vaut 200
     * _2ème test_ : **TRUE** car les identifiants spécifiés en entrée sont présents dans la BDD
     * _3ème test_ : **FALSE** car le username existe dans la BDD (permet de savoir si le problème vient du username)
