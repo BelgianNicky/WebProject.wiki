@@ -2,6 +2,6 @@ explication du fonctionnement du groupe, de la collaboration, résumé du timesh
 
 Clockify Mathias : 
 
-![Clockify](https://user-images.githubusercontent.com/43479118/91105216-c6d7a100-e66f-11ea-8501-8225a3251d83.png)
+![Clockify](https://user-images.githubusercontent.com/43479118/91105253-e1117f00-e66f-11ea-8f23-b304326dc560.png)
 
   !! A COMPLETER !! 
