@@ -23,4 +23,17 @@ Voici une liste exhaustive des tests réalisés :
     * _4ème test_ : **FALSE** car l'utilisateur n'est pas créé pour une autre raison que l'email (ici, le problème ne vient pas de l'email)
 ![Créer un nouvel utilisateur](https://user-images.githubusercontent.com/43479118/91058031-46da1880-e628-11ea-8282-ad3a47dbd0e1.png)
 
+* Modèle **Pani_Prod** (table intermédiaire entre Panier et Produit) :
+  * Ajouter un produit au panier d'un utilisateur :
+    * !!! A COMPLETER MAXIMILIEN A COMPLETER !!!
+  * Supprimer un produit du panier d'un utilisateur :
+    * _Valeurs entrées_ : données passées dans le body avec : "panierId" : 1, "produitId" : 1
+    * _1er test_ : **TRUE** car le status code vaut 200
+    * _2ème test_ : **FALSE** car le produit n'a pas été mis à jour dans le panier de l'utilisateur (donc soit erreur, soit supprimé)
+    * _3ème test_ : **TRUE** car le produit a été supprimé du panier de l'utilisateur (=> il ne restait plus qu'une quantité de ce produit dans le panier)
+  * Récupérer tous les produits lié au panier d'un utilisateur :
+    * _Valeurs entrées_ : données passées dans le body avec : "panierId" : 1, "produitId" : 1
+    * _1er test_ : **TRUE** car le status code vaut 200
+    * _2ème test_ : **TRUE** car les identifiants spécifiés en entrée sont présents dans la BDD
+
 
