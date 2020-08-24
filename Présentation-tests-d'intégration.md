@@ -6,6 +6,7 @@ Voici une liste exhaustive des tests réalisés :
   <li>Modèle **Users**
     <ol>
       <li>azeaaz</li>
+      <li>azeaz</li>
     </ol>
   </li>
 </ol>
