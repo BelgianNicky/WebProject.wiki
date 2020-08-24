@@ -3,7 +3,7 @@ Nous avons mis en place une série de tests avec l'outil **Postman** permettant 
 Voici une liste exhaustive des tests réalisés : 
 
 <ol> 
-  <li>Modèle **Users** :
+  <li>Modèle <b>Users</b> :
     <ol>
       <li>Récupérer un utilisateur sur base de son id</li>
 
