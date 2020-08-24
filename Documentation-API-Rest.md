@@ -24,15 +24,15 @@
 * POST http://localhost:8080/api/users
   * _Description_ : Permet de créer un nouvel utilisateur en vérifiant que le username et l'email n'existe pas déjà dans la DB
   * _Valeurs d'entrées_ : 
-    * **un body** contenant tous les attributs qu'un utilisateur rempli à l'inscription
+    * **un body (objet Json)** contenant tous les attributs qu'un utilisateur rempli à l'inscription
     * **Exemple** : ![Permet de créer un nouvel utilisateur (ENTREE)](https://user-images.githubusercontent.com/43479118/91097628-5e34f800-e660-11ea-8b8e-d0534b5cd7ec.png)
-
   * _Valeurs de sortie_ : 
-    * **Un objet Json** reprenant le résultat du test :
-       * **"boolean": true** si la paire username/password renseigné existe dans la DB
-       * **"boolean": false** si la paire username/password renseigné n'existe pas dans la DB
+    * **Un objet Json** contenant :
+       * SOIT **"boolean": true** si l'utilisateur a pu être créé et sauvegardé correctement
+       * SOIT **"error": "username already exists", "boolean": false** si l'utilisateur n'a pas pu être créé car le username existe déjà dans la DB
+       * SOIT **"error": "email already exists", "boolean": false** si l'utilisateur n'a pas pu être créé car l'email existe déjà dans la DB
     * **Exemple** : 
-![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91097068-59bc0f80-e65f-11ea-8fa8-4428d66480be.png)
+![Permet de créer un nouvel utilisateur (SORTIE)](https://user-images.githubusercontent.com/43479118/91098381-a7397c00-e661-11ea-9d87-de098222fa59.png)
 ## Panier
 
 
