@@ -1,4 +1,4 @@
-Nous avons mis en place une série de tests avec l'outil **Postman** permettant de vérifier que les fonction appelées dans les RESTApis fonctionnent correctement. 
+Nous avons mis en place une série de tests avec l'outil **Postman** permettant de vérifier que les fonction appelées dans les RESTApis fonctionnent correctement. Ces fonctions sont essentielles au bon fonctionnement du site, c'est grâce à elle que nous pouvons dynamiquement ajouter, récupérer, modifier ou supprimer des données dans la base de données. Les fonctions testées ci-dessous ont été implémentées pendant la réalisation de nos Technical Tasks (cfr Trello) et permettent chacune de répondre au besoin d'une User-story pour effectuer une action sur la base de données.
 
 Voici une liste exhaustive des tests réalisés : 
 
