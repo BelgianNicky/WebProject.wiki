@@ -41,9 +41,9 @@
     * **Un paramètre** : l'id du panier recherché
     * **Exemple** : http://51.210.149.38:3000/api/panier/1
   * _Valeurs de sortie_ : 
-    * **Un objet Json** reprenant les données de l'utilisateur dont l'id est passé en paramètre
+    * **Un objet Json** reprenant les données du panier dont l'id panier est passé en paramètre
     * **Exemple** : 
-![Permet de récupérer les données d'un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91096114-c0402e00-e65d-11ea-844d-3d862272286f.png)
+![Permet de récupérer le panier d'un utilisateur sur base de son id de panier](https://user-images.githubusercontent.com/43479118/91099421-8eca6100-e663-11ea-9129-04004f807209.png)
 
 ## Pani_Prod
 
