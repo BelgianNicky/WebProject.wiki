@@ -16,7 +16,7 @@ Voici une liste exhaustive des tests réalisés :
     * _4ème test_ : **FALSE** car le password correspondant au username existe dans la BDD (permet de savoir si le problème vient du password)
 ![Tester que les identifiants envoyés son corrects](https://user-images.githubusercontent.com/43479118/91058016-417cce00-e628-11ea-8587-d62146851c83.png)
   * Créer un nouvel utilisateur :
-    * _Valeurs entrées_ : données passées dans le body avec : "username": "Virginie", "email": "Virginie@hotmail.com", etc...
+    * _Valeurs entrées_ : données passées dans le body avec : "username": "Virginie", "password": "virgnie123", "email": "Virginie@hotmail.com", "full_name": "virginie lefebvre", "adresse": "Rue des coquelicots", "ville": "bruxelles", "code_postal": "1300"
     * _1er test_ : **TRUE** car le status code vaut 200
     * _2ème test_ : **FALSE** car l'utilisateur n'est pas créé et sauvegardé correctement (car le username ou l'email existe déjà)
     * _3ème test_ : **TRUE** car l'utilisateur n'est pas créé du fait que l'username existe déjà (permet de savoir que le problème vient du username)
