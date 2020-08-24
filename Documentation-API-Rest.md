@@ -9,7 +9,7 @@
     * **Exemple** : 
 ![Permet de récupérer les données d'un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91096114-c0402e00-e65d-11ea-844d-3d862272286f.png)
 
-* GET http://51.210.149.38:3000/api/users
+### GET http://51.210.149.38:3000/api/users
   * _Description_ : Permet de tester que les identifiants envoyés sont corrects (username et password existant dans la DB)
   * _Valeurs d'entrées_ : 
     * **Une query de 2 éléments** : le username et le password à tester
@@ -21,7 +21,7 @@
     * **Exemple** : 
 ![Permet de tester que les identifiants envoyés sont corrects](https://user-images.githubusercontent.com/43479118/91098797-6a21b980-e662-11ea-92f6-e05b5d875b94.png)
 
-* POST http://51.210.149.38:3000/api/users
+### POST http://51.210.149.38:3000/api/users
   * _Description_ : Permet de créer un nouvel utilisateur en vérifiant que le username et l'email n'existe pas déjà dans la DB
   * _Valeurs d'entrées_ : 
     * **un body (objet Json)** contenant tous les attributs qu'un utilisateur rempli à l'inscription
@@ -35,7 +35,7 @@
 ![Permet de créer un nouvel utilisateur (SORTIE)](https://user-images.githubusercontent.com/43479118/91098381-a7397c00-e661-11ea-9d87-de098222fa59.png)
 
 ## Panier
-* GET http://51.210.149.38:3000/api/panier/:id
+### GET http://51.210.149.38:3000/api/panier/:id
   * _Description_ : Permet de récupérer le panier d'un utilisateur sur base de son id de panier
   * _Valeurs d'entrées_ : 
     * **Un paramètre** : l'id du panier recherché
