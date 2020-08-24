@@ -3,7 +3,7 @@
   * _Description_ : Permet de récupérer les données d'un utilisateur sur base de son id
   * _Valeurs d'entrées_ : 
     * **Un paramètre** : l'id de l'utilisateur recherché 
-    * **Exemple** : http://localhost:8080/api/users/1
+    * **Exemple** : http://localhost:8080/api/users/6
   * _Valeurs de sortie_ : 
     * **Un objet Json** reprenant les données de l'utilisateur dont l'id est passé en paramètre
     * **Exemple** : 
