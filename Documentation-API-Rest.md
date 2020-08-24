@@ -8,7 +8,16 @@
     * **Un objet Json** reprenant les données de l'utilisateur dont l'id est passé en paramètre
     * **Exemple** : 
 ![Permet de récupérer les données d'un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91096114-c0402e00-e65d-11ea-844d-3d862272286f.png)
-
+* GET http://localhost:8080/api/users
+  * _Description_ : Permet de tester que les identifiants envoyés sont corrects (username et password existant dans la DB)
+  * _Valeurs d'entrées_ : 
+    * **Une query de 2 éléments** : le username et le password à tester
+    * **Exemple** : http://localhost:8080/api/users?username=Mathias&password=Mathias123
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** reprenant : 
+       * les données de l'utilisateur dont l'id est passé en paramètre
+    * **Exemple** : 
+![Permet de récupérer les données d'un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91096114-c0402e00-e65d-11ea-844d-3d862272286f.png)
 ## Panier
 
 
