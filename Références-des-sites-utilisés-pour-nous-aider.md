@@ -3,7 +3,18 @@ Voici la liste des sites qui nous aidé durant ce projet :
 * Front-end : 
   * https://openclassrooms.com/fr/courses/6390311-creez-une-application-web-avec-vue-js
   * https://bootstrap-vue.org/docs
-  * !! A COMPLETER (Nicky) !! 
+  * https://stackoverflow.com/questions/41835716/how-do-i-set-initial-state-in-vuex-2
+  * https://www.youtube.com/watch?v=Wy9q22isx3U&t=4000s
+  * https://forum.vuejs.org/t/media-query-in-vue-js/59913/3
+  * https://vuejs.org/v2/cookbook/unit-testing-vue-components.html
+  * https://vuejs.org/v2/cookbook/using-axios-to-consume-apis.html#Fetch-API
+  * https://v1.vuejs.org/guide/events.html
+  * https://vuejs.org/v2/guide/computed.html
+  * https://vuejs.org/v2/guide/components-dynamic-async.html
+  * https://stackoverflow.com/questions/32106155/can-you-force-vue-js-to-reload-re-render
+  * https://stackoverflow.com/questions/59870827/how-to-concatenate-string-and-variable-in-vue-js
+  * https://stackoverflow.com/questions/47717415/mounted-method-is-fired-before-data-loaded-vuejs
+  * https://stackoverflow.com/questions/36764151/vue-js-inheritance-call-parent-method
 * Back-end : 
   * https://stackoverflow.com/
   * https://sequelize.org/master/manual/
