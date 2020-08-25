@@ -1,1 +1,1 @@
-![](https://github.com/BelgianNicky/WebProject/blob/master/diagramme classe.jpg)
+![Image diagramme classe](https://github.com/BelgianNicky/WebProject/blob/master/diagramme classe.jpg)
