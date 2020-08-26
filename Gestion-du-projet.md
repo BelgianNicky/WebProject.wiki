@@ -4,4 +4,8 @@ Clockify Mathias Gassmann :
 
 ![Clockify](https://user-images.githubusercontent.com/43479118/91105253-e1117f00-e66f-11ea-8f23-b304326dc560.png)
 
+Clockify Nicky Riat :
+
+![ClockifyNicky](http://prntscr.com/u6823m)
+
   !! A COMPLETER !! 
