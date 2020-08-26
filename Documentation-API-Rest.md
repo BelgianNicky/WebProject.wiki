@@ -68,5 +68,14 @@
        * SOIT **"Cannot read property 'produitId' of null"** : il n'y a plus d'enregistrement lié à la paire panierId/produitId et aucune action n'est entreprise. 
     * **Exemple** : 
 ![Permet de supprimer un produit du panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91101345-22516100-e667-11ea-912c-042f5f7f9489.png)
+# Produit
+### GET http://51.210.149.38:3000/api/produit
+ * _Description_ : Permet de récupérer tous les produits lier à un type
+  * _Valeurs d'entrées_ : 
+    * **Une query de 1 éléments** : l'id du type qui est passé dans la query
+    * **Exemple** : http://51.210.149.38:3000/api/panier?typeId=3
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** reprenant la liste de tous les produits dont le typeId vaut 3. 
+       
 
 !! A COMPLETER (Maximilien) !! 
