@@ -76,6 +76,19 @@
     * **Exemple** : http://51.210.149.38:3000/api/panier?typeId=3
   * _Valeurs de sortie_ : 
     * **Un objet Json** reprenant la liste de tous les produits dont le typeId vaut 3. 
-       
-
-!! A COMPLETER (Maximilien) !! 
+# Type
+### GET http://51.210.149.38:3000/api/produit
+ * _Description_ : Permet de récupérer tous les types d'une catégorie
+  * _Valeurs d'entrées_ : 
+    * **Une query de 1 éléments** : l'id de la catégorie qui est passé dans la query
+    * **Exemple** : http://51.210.149.38:3000/api/type?categorieId=3
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** reprenant la liste de tous les types dont la categorieId vaut 3.
+# Categorie
+### GET http://51.210.149.38:3000/api/categorie
+ * _Description_ : Permet de récupérer toutes les categories
+  * _Valeurs d'entrées_ : 
+    * aucune
+    * **Exemple** : http://51.210.149.38:3000/api/categorie/
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** reprenant la liste de toutes les catégories existantes.
