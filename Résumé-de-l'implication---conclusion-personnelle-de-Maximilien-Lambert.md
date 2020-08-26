@@ -1,2 +1,8 @@
-* Tâches réalisées : 
-* > fes
+Prénom : **Maximilien**, Nom : **Lambert**
+
+* **Tâches réalisées  :** 
+  * Au début du projet, nous avions décidé d'assigner le partie Front-End à Nicky et Mathias et la partie Back-end à moi uniquement.J'ai donc crée les 
+    différents schéma pour la base de donnée et je me suis occupé de sa mise en place.J'ai également dû suivre un tuto NodeJS pour le Back-end. Nous nous sommes vite rendu compte que la charge de travail en back-end était plus conséquente et qu'elle était indispensable pour que la partie front-end puisse avancer.Mathias m'a donc rejoins sur la partie back-end. Nous avons pris la décision d'utilisé Sequelize pour facilité nos requêtes et crée notre API.J'ai donc crée les différents model pour nos tables, les fonctions CRUD mais aussi des fonctions plus complexe pour certaines tables,les tests pour chacune des fonctions via Postman, les différentes routes d'accès et aussi la connexion à notre VPS.
+
+* **Conclusion personnelles :** 
+  * Je pense que c'est le plus gros projet que j'ai eu l'occasion de réaliser à l’Ephec. Que ce soit au point de vue du temps nécessaire a sa réalisation mais également en quantité de nouvelles notions qui m'étaient inconnues.En effet, je n'avais aucune connaissance en Back-end, jamais coder en NodeJS, jamais entendu parler de Sequelize et tous les liens entre le front, le back et la base de données étaient encore flou pour moi.Réaliser ce projet en 1 mois et demi a donc été un véritable défi et je pense qu'avec l'aide de mes deux collègues nous l'avons relever
