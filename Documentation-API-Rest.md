@@ -34,6 +34,15 @@
     * **Exemple** : 
 ![Permet de créer un nouvel utilisateur (SORTIE)](https://user-images.githubusercontent.com/43479118/91098381-a7397c00-e661-11ea-9d87-de098222fa59.png)
 
+### PUT http://51.210.149.38:3000/api/users/:id
+  * _Description_ : Permet de modifier les champs d'un utilisateur
+  * _Valeurs d'entrées_ : 
+    * **Un paramètre** : l'id de l'utilisateur 
+    * **Un body** : contenant tous les champs à modifier avec leurs nouvelles valeurs
+    * **Exemple** : http://51.210.149.38:3000/api/users/6 
+  * _Valeurs de sortie_ : 
+       * SOIT **{ "User was updated succesfully}** si l'utilisateur a pu être modifié correctement
+       * SOIT **{ "Cannot update User with id=${6}. Maybe User was not found or req.body is empty!"}**Si il y a eu un problème dans la modification
 # Panier
 ### GET http://51.210.149.38:3000/api/panier/:id
   * _Description_ : Permet de récupérer le panier d'un utilisateur sur base de son id de panier
