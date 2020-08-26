@@ -21,7 +21,9 @@ Voici la liste des sites qui nous aidé durant ce projet :
   * https://medium.com/@mridu.sh92/a-quick-guide-for-authentication-using-bcrypt-on-express-nodejs-1d8791bb418f
   * https://bezkoder.com/node-js-express-sequelize-mysql/
   * https://medium.com/@panzelva/deploying-express-js-website-to-vps-with-nginx-pm2-and-ubuntu-18-04-8c5d32593211
-  * !! A COMPLETER (Maximilien) !! 
+  * https://bezkoder.com/sequelize-associate-one-to-many/
+  * https://bezkoder.com/sequelize-associate-many-to-many/
 
 * Base de données : 
-  * !! A COMPLETER MAXIMILIEN (liens qui t'ont été utiles pour la DB) !!
+  * https://www.youtube.com/watch?v=ug0TFsort24
+  * https://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
