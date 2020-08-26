@@ -6,6 +6,6 @@ Clockify Mathias Gassmann :
 
 Clockify Nicky Riat :
 
-![ClockifyNicky]()
+![ClockifyNicky](https://i.imgur.com/18qq2oj.jpeg)
 
   !! A COMPLETER !! 
