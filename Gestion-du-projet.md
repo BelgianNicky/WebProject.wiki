@@ -8,4 +8,7 @@ Clockify Nicky Riat :
 
 ![ClockifyNicky](https://i.imgur.com/rNThMoq.jpeg)
 
-  !! A COMPLETER !! 
+Clockify Maximilien Lambert :
+
+![ClockifyMax](https://i.imgur.com/lQZMtVQ.png)
+
