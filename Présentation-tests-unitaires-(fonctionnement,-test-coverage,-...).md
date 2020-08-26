@@ -7,12 +7,15 @@ Nous effectuons une batterie de tests sur la page d'inscription. En effet, beauc
 La page d'inscription demande ces éléments : 1)Nom d'utilisateur 2)Nom et prénom 3)Adresse de livraison 4)Ville 5)Code postal 6)email 7)Mot de passe 8) Confirmation du mot de passe
 
 Les tests effectués sont : 
-0) Si l'ensemble des "fields" sont vides, une erreur apparait
-1) Si seul le "nom d'utilisateur" est manquant, une erreur apparait
-2) Si seul le "nom et prénom" est manquant, une erreur apparait
-3) Si seul l' "Adresse de livraison" est manquante, une erreur apparait
-4) Si seul la "Ville" est manquante, une erreur apparait
-5) Si seul le "Code postal" est manquant, une erreur apparait
-6) Si seul l'adresse "email" est manquant, une erreur apparait
-7) Si le "Mot de passe" et "Confirmation Mot de passe" ne coïncident pas, une erreur apparait
-8) Si une adresse "email" non valide est entrée, un erreur apparait
+
+0) Si l'ensemble des "fields" sont vides, une erreur apparaît
+1) Si seul le "nom d'utilisateur" est manquant, une erreur apparaît
+2) Si seul le "nom et prénom" est manquant, une erreur apparaît
+3) Si seul l' "Adresse de livraison" est manquante, une erreur apparaît
+4) Si seul la "Ville" est manquante, une erreur apparaît
+5) Si seul le "Code postal" est manquant, une erreur apparaît
+6) Si seul l'adresse "email" est manquant, une erreur apparaît
+7) Si le "Mot de passe" et "Confirmation Mot de passe" ne coïncident pas, une erreur apparaît
+8) Si une adresse "email" non valide est entrée, un erreur apparaît
+
+Pour chacun de ces tests, on remplit les éléments nous intéressant, on "submit" le "form" ,et on vérifie les événements qui suivent le "submit", à savoir qu'une erreur apparait sur l'écran afin d'expliquer qu'il y a une erreur.
