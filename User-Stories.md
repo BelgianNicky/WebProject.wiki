@@ -9,7 +9,7 @@ Voici la liste de nos user stories (une description plus détaillée de leurs im
    * 3.2. En tant qu'utilisateur, j'aimerais pouvoir me connecter à mon compte afin d'avoir accès à toutes les fonctionnalités du site
    * 3.3. En tant qu'utilisateur, j'aimerais pouvoir accéder à mon panier récapitulant les achats que j'aimerais effectuer
    * 3.4. En tant qu'utilisateur, j'aimerais pouvoir ajouter des éléments à mon panier
-   * 3.5. En tant qu'utilisateur, j'aimerais pouvoir passer commande une fois mon panier fini et la finaliser
+   * 3.5. En tant qu'utilisateur, j'aimerais pouvoir passer commande et la finaliser
 
 4. En tant qu'utilisateur, j'aimerais avoir un site "responsive" me permettant de l'utiliser depuis toute plateforme.
 
