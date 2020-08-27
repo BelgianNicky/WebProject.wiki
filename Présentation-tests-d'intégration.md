@@ -22,7 +22,12 @@ Voici une liste exhaustive des tests réalisés :
     * _3ème test_ : **TRUE** car l'utilisateur n'est pas créé du fait que l'username existe déjà (permet de savoir que le problème vient du username)
     * _4ème test_ : **FALSE** car l'utilisateur n'est pas créé pour une autre raison que l'email (ici, le problème ne vient pas de l'email)
 ![Créer un nouvel utilisateur](https://user-images.githubusercontent.com/43479118/91058031-46da1880-e628-11ea-8282-ad3a47dbd0e1.png)
-
+* Mettre à jour un utilisateur :
+    * _Valeurs entrées_ : paramètre dans l'url id:3 et données passées dans le body avec : "email":"MonNouveauMail@gmail.com"
+    * _1er test_ : **TRUE** car le status code vaut 200
+    * _2ème test_ : **FALSE** car l'utilisateur n'est pas créé et sauvegardé correctement (car le username ou l'email existe déjà)
+    * _3ème test_ : **TRUE** car l'utilisateur n'est pas créé du fait que l'username existe déjà (permet de savoir que le problème vient du username)
+    * _4ème test_ : **FALSE** car l'utilisateur n'est pas créé pour une autre raison que l'email (ici, le problème ne vient pas de l'email)
 * Modèle **Pani_Prod** (table intermédiaire entre Panier et Produit) :
   * Ajouter un produit au panier d'un utilisateur :
     * !!! A COMPLETER MAXIMILIEN !!!
