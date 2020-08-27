@@ -129,4 +129,4 @@
     * **Exemple** : http://51.210.149.38:3000/api/commande/
   * _Valeurs de sortie_ : 
     * Soit **Un objet Json** reprenant la commande qui vient d'être créée.
-    * Soit ** {"Some error occurred while creating the commande"} si la commande n'a pas pu être créée.
+    * Soit ** {"Some error occurred while creating the commande"}** si la commande n'a pas pu être créée.
