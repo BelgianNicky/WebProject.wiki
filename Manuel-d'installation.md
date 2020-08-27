@@ -20,7 +20,7 @@ sudo cp -r /dist/ /var/www/html/
 ```
 sudo apt-get install mysql
 ```
-* 2.2 Pour remplir la base de données
+* 2.2 Remplir la base de données
 ```
 Voir wiki R5 "Techniques de déploiement"
 ```
