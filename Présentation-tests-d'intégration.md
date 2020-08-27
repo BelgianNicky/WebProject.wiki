@@ -31,7 +31,7 @@ Voici une liste exhaustive des tests réalisés :
   * Ajouter un produit au panier d'un utilisateur :
     * _Valeurs entrées_ : body : panierID et produitId
     * _1er test_ : **TRUE** car le status code vaut 200
-    * _2ème test_ : **TRUE** car le produit a pas été mis à jour dans le panier de l'utilisateur
+    * _2ème test_ : **TRUE** car le produit a été mis à jour dans le panier de l'utilisateur
     * _3ème test_ : **FALSE** car le produit n'a pas pu être mis à jour dans le panier de l'utilisateur
 ![Ajouter un produit du panier d'un utilisateur](https://i.imgur.com/ypyFe2e.png)
   * Supprimer un produit du panier d'un utilisateur :
