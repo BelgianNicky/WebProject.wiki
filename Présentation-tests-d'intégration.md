@@ -53,5 +53,5 @@ Voici une liste exhaustive des tests réalisés :
   * Crée une commande sur base d'un panierId :
     * _Valeurs entrées_ : un body contenant: "mode_payement":"testpaypal","panierId":"10"
     * _1er test_ : **TRUE** car le status code vaut 200
-    * _2ème test_ : **False** car le panier a bien été créée
+    * _2ème test_ : **False** car la commande a bien été créée
 ![Crée une commande](https://i.imgur.com/5nNWs3C.png)
