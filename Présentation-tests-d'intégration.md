@@ -25,9 +25,8 @@ Voici une liste exhaustive des tests réalisés :
 * Mettre à jour un utilisateur :
     * _Valeurs entrées_ : paramètre dans l'url id:3 et données passées dans le body avec : "email":"MonNouveauMail@gmail.com"
     * _1er test_ : **TRUE** car le status code vaut 200
-    * _2ème test_ : **FALSE** car l'utilisateur n'est pas créé et sauvegardé correctement (car le username ou l'email existe déjà)
-    * _3ème test_ : **TRUE** car l'utilisateur n'est pas créé du fait que l'username existe déjà (permet de savoir que le problème vient du username)
-    * _4ème test_ : **FALSE** car l'utilisateur n'est pas créé pour une autre raison que l'email (ici, le problème ne vient pas de l'email)
+    * _2ème test_ : **True** car l'email de l'utilisateur a bien été mis à jour
+![Update utilisateur](https://i.imgur.com/DroMx6J.png)
 * Modèle **Pani_Prod** (table intermédiaire entre Panier et Produit) :
   * Ajouter un produit au panier d'un utilisateur :
     * !!! A COMPLETER MAXIMILIEN !!!
