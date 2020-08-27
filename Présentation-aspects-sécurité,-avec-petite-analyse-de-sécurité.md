@@ -19,7 +19,7 @@
   * Enfin, pour les raisons citées ci-dessus, nous avons donc décidé de faire repasser notre site logistick.be en http afin de pouvoir faire des requêtes sur notre API. Nous avons préféré avoir un site fonctionnel mais non sécurisé du point de vue https plutôt qu'un site sécurisé du point de vue https mais non fonctionnel car impossibilité d'accéder au serveur web API étant en http. 
 
 ## Sécurité niveau base de données
-* Sécurité des mots de passes. Il est important de ne jamais stocker les mots de passes en clairs sur une base de données. C'est pourquoi nous utilisons "Bcrypt" pour hasher nos mots de passes. Bcrypt est un bon choix, car il rajoute au hashage un "salt", ce qui protège des "Rainbow Tables".
+* Sécurité des mots de passes. Il est important de ne jamais stocker les mots de passes en "clair" dans une base de données. C'est pourquoi nous utilisons "Bcrypt" pour "hasher" nos mots de passes. Bcrypt est un bon choix, car il rajoute au hashage un "salt", ce qui protège des "Rainbow Tables".
 
 * Pour la protection de la base de données, nous avons créé des users spéficiques avec des droits adaptés. Celle-ci n'est pas accessible depuis l'extérieur.
 
