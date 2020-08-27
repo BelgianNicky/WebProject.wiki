@@ -9,6 +9,6 @@ La partie statique du site  ne change pas, peu importe les changements effectué
 La partie dynamique du site quant à elle change en fonction de la personne qui y accède. L'ensemble du site, à part la page d'accueil est dynamique.
 Il existe alors : 
 ### Les pages dynamiques partagées par tous et toutes
-Comme le catalogue, l'inscription et la connexion, qui en fonction des éléments de la base de données, montre les produits disponibles, permet de créer son compte ou de se connecter) 
-### Les pages spécifique à l'utilisateur
-Comme son panier, qui ne contient que les produits qu'il a ajouté via la page catalogue. Ces informations ne sont accessible que par lui.
+Comme le catalogue, l'inscription et la connexion, qui, en fonction de la base de données, affiche les produits disponibles, permet de créer son compte ou de se connecter) 
+### Les pages spécifiques à l'utilisateur
+Comme son panier, qui ne contient que les produits qu'il a ajouté via la page catalogue. Ces informations ne sont vues que par lui.
