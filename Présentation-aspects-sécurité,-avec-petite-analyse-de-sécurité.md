@@ -1,6 +1,6 @@
 #Aspects de sécurité mis en place dans notre projet
 
-## Sécurité mise en place sur notre VPS
+## Sécurité mise en place niveau serveur (VPS)
   * Le vps est à jour
   * Désactivation de l'accès au serveur via l'utilisateur root
   * Installation et configuration de Fail2ban
