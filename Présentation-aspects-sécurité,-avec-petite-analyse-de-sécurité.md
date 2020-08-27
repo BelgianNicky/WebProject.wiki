@@ -6,7 +6,7 @@
   * Désactivation de l'accès au serveur via l'utilisateur root
   * Installation et configuration de Fail2ban
   * Désactivation de l'authentification par mot de passe
-  * Activation de l'authentification par clé publique
+  * Activation de l'authentification par pair de clés publique/privée
   * Mise en place d'un Firewall (UFW) sur le VPS hébergeant notre application web. Seul les ports liés aux services mises en place sur notre VPS sont ouverts : 
     * **22 :** Permet d'accéder au serveur via SSH
     * **3306 :** Permet d'accéder à notre base de données 
