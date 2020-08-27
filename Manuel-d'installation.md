@@ -4,7 +4,7 @@ Ce manuel d'installation est destiné à être utilisé sur Linux.
 0. S'assurer que le vps soit à jour
 ```
 sudo apt-get update
-sudo aptr-get upgrade
+sudo apt-get upgrade
 ```
 1.1 Installer nginx
 ```
