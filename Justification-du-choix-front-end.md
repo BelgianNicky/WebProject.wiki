@@ -6,4 +6,6 @@ Nous avons décidé de coder notre front end en Vue.js!
 
 3. De plus, sa popularité ne cesse de grandir.
 
-4. Enfin, il offre une interface graphique très intuitive pour la gestion du projet, que ça soit l'installation de nouvelles libraires, la gestion des dépendances ou encore le build du projet.
+4. Il offre une interface graphique très intuitive pour la gestion du projet, que ça soit l'installation de nouvelles libraires, la gestion des dépendances ou encore le build du projet.
+
+5. Enfin, vue.js est souvent couplé à node.js. Ayant choisi node.js comme back end, cela nous conforte dans notre choix.
