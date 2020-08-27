@@ -36,7 +36,7 @@ npm install express cors --save
 
 * 3.2 Créer un fichier 'server.js' avec le contenu suivant : [server.js](https://github.com/BelgianNicky/WebProject/blob/master/BDD/nodejs-express-sequelize-mysql/server.js)
 
-* 3.3 Lancer l'api rest
+* 3.3 Lancer l'Api REST
 ```
 node server.js
 ```
