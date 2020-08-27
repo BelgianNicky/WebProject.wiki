@@ -6,7 +6,7 @@ Clockify Mathias Gassmann :
 
 Clockify Nicky Riat :
 
-![ClockifyNicky](https://i.imgur.com/rNThMoq.jpeg)
+![ClockifyNicky](https://i.imgur.com/d5b0PSk.png)
 
 Clockify Maximilien Lambert :
 
