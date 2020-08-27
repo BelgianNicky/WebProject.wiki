@@ -1,11 +1,13 @@
 Ce manuel d'installation est destiné à une installation sur linux.
 
 
-* 0. S'assurer que le vps soit à jour
+#VPS
 ```
 sudo apt-get update
 sudo apt-get upgrade
 ```
+#NGINX
+
 * 1.1 Installer nginx
 ```
 sudo apt-get install nginx
@@ -15,6 +17,7 @@ sudo apt-get install nginx
 ```
 sudo cp -r /dist/ /var/www/html/
 ```
+#MYSQL
 
 * 2.1 Installer mysql
 ```
@@ -24,6 +27,6 @@ sudo apt-get install mysql
 ```
 Voir wiki R5 "Techniques de déploiement"
 ```
-
+#API
 * 3.1 Installer l'API
 
