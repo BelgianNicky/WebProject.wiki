@@ -10,5 +10,5 @@ Clockify Nicky Riat :
 
 Clockify Maximilien Lambert :
 
-![ClockifyMax](https://i.imgur.com/lQZMtVQ.png)
+![ClockifyMax](https://i.imgur.com/KHsQyb5.png)
 
