@@ -53,6 +53,16 @@ Voici une liste exhaustive des tests réalisés :
     * _2ème test_ : **TRUE** car le panier avec l'id 1 est renvoyé
 ![Récupérer le panier d'un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91069810-23b66580-e636-11ea-89cd-d97a685f086e.png)
 
+* Modèle **Categorie** :
+  * Renvoie toutes les catégories :
+    * Aucune
+    * _1er test_ : **TRUE** car le status code vaut 200
+
+* Modèle **Type** :
+  * Renvoie tous les types selon un categorieId:
+    * _Valeurs entrées_ : un body contenant: "categorieId":"3"
+    * _1er test_ : **TRUE** car le status code vaut 200
+
 * Modèle **Commande** :
   * Crée une commande sur base d'un panierId :
     * _Valeurs entrées_ : un body contenant: "mode_payement":"testpaypal","panierId":"10"
