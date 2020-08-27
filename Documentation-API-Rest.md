@@ -91,9 +91,9 @@
 ![Permet de supprimer un produit du panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91101345-22516100-e667-11ea-912c-042f5f7f9489.png)
 # Produit
 ### GET http://51.210.149.38:3000/api/produit
- * _Description_ : Permet de récupérer tous les produits lier à un type
+ * _Description_ : Permet de récupérer tous les produits liés à un type
   * _Valeurs d'entrées_ : 
-    * **Une query de 1 éléments** : l'id du type qui est passé dans la query
+    * **Une query de 1 élément** : l'id du type qui est passé dans la query
     * **Exemple** : http://51.210.149.38:3000/api/panier?typeId=3
   * _Valeurs de sortie_ : 
     * **Un objet Json** reprenant la liste de tous les produits dont le typeId vaut 3.
@@ -122,10 +122,10 @@
     * **Un objet Json** reprenant la liste de toutes les catégories existantes.
 # Commande
 ### POST http://51.210.149.38:3000/api/commande
- * _Description_ : Permet de crée une commande 
+ * _Description_ : Permet de créer une commande 
   * _Valeurs d'entrées_ : 
-    * **un body** contenant le mode de payement et l'id du panier correspondant
+    * **un body** contenant le mode de paiement et l'id du panier correspondant
     * **Exemple** : http://51.210.149.38:3000/api/commande/
   * _Valeurs de sortie_ : 
     * Soit **Un objet Json** reprenant la commande qui vient d'être créée.
-    * Soit **{"Some error occurred while creating the commande"}** si la commande n'a pas pu être créé.
+    * Soit **{"Some error occurred while creating the commande"}** si la commande n'a pas pu être créée.
