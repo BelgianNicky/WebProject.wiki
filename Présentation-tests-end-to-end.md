@@ -1,1 +1,1 @@
-!! A COMPLETER !! 
+Nous n'avons pas implémenté de tests end to end
