@@ -66,8 +66,7 @@
 ![Permet de récupérer tous les produits liés au panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91100328-457b1100-e665-11ea-9bb5-7210092f86a1.png)
 
 ### POST http://51.210.149.38:3000/api/pani_prod
-  * _Description_ : Permet d'ajouter un nouvel enregistrement contenant l'id produit passé en paramètre et l'id panier passé dans le body et le panier 
-                    est mis à jour. 
+  * _Description_ : Permet d'ajouter un nouvel enregistrement contenant l'id produit (passé en paramètre) et l'id panier (passé dans le body) ce qui met à jour le panier. 
   * _Valeurs d'entrées_ : 
     * **Un body de 2 éléments** : l'id du panier et l'id du produit à ajouter dans le pani_prod
     * **Exemple** : http://51.210.149.38:3000/api/pani_prod/
