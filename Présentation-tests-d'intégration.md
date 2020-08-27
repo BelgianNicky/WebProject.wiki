@@ -43,7 +43,7 @@ Voici une liste exhaustive des tests réalisés :
   * Récupérer tous les produits liés au panier d'un utilisateur :
     * _Valeurs entrées_ : paramètre dans l'url : id = 1
     * _1er test_ : **TRUE** car le status code vaut 200
-    * _2ème test_ : **TRUE** car tous les produits lié au panier d'id 1 sont bien récupérés
+    * _2ème test_ : **TRUE** car tous les produits liés au panier d'id 1 sont bien récupérés
 ![Récupérer tous les produits liés au panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91068981-4dbb5800-e635-11ea-897a-a9d6e20dd5db.png)
 
 * Modèle **Panier** :
