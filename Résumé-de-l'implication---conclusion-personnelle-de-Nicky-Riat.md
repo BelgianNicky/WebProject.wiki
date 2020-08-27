@@ -9,7 +9,7 @@ Prénom : **Nicky**, Nom : **Riat**
   * Enfin, j'ai lié l'utilisateur à son panier, afin de permettre d'ajouter des produits du catalogue à son panier.
   * J'ai par ailleurs continué à developper mes vues et components avec le "responsive" en tête, ce qui m'a permis de ne pas devoir repasser sur mes pages pour les rendrent "responsives".
 
-* **Conclusion personnelles :** 
+* **Conclusion personnelle :** 
 
 Ayant déjà codé quelques projets en html / js et jquery / css, je m'étais à premier abord dit que ce serait facile. Néanmoins , l'approche complètement différente de vue.js m'a surpris. J'ai eu un peu de mal à me mettre dans ce projet au début, car j'avais tendance à me dire que je pourrais coder la même chose plus rapidement si je l'avais fait en html/js. Néanmoins, à force d'apprendre comment utiliser vue.js, je me suis rendu compte de la puissance des views et components !
 
