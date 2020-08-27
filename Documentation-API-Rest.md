@@ -101,3 +101,12 @@
     * **Exemple** : http://51.210.149.38:3000/api/categorie/
   * _Valeurs de sortie_ : 
     * **Un objet Json** reprenant la liste de toutes les catégories existantes.
+# Commande
+### POST http://51.210.149.38:3000/api/commande
+ * _Description_ : Permet de crée une commande 
+  * _Valeurs d'entrées_ : 
+    * **un body** contenant le mode de payement et l'id du panier correspondant
+    * **Exemple** : http://51.210.149.38:3000/api/commande/
+  * _Valeurs de sortie_ : 
+    * Soit **Un objet Json** reprenant la commande qui vient d'être créée.
+    * Soit ** {"Some error occurred while creating the commande"} si la commande n'a pas pu être créée.
