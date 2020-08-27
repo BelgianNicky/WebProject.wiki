@@ -28,10 +28,15 @@ sudo apt-get install mysql
 Voir wiki R5 "Techniques de déploiement"
 ```
 # API
-* 3.1 Installer l'API
+* 3.1 Installer Express et Cors
 
 ```
 npm install express cors --save
 ```
 
-  * Créer un fichier 'server.js' avec le contenu suivant : [server.js](https://github.com/BelgianNicky/WebProject/blob/master/BDD/nodejs-express-sequelize-mysql/server.js) (cliquez sur 'server.js' pour voir le contenu)
+* 3.2 Créer un fichier 'server.js' avec le contenu suivant : [server.js](https://github.com/BelgianNicky/WebProject/blob/master/BDD/nodejs-express-sequelize-mysql/server.js) (cliquez sur 'server.js' pour voir le contenu)
+
+* 3.3 Lancer le serveur web api 
+```
+node server.js
+```
