@@ -2,7 +2,7 @@
 
 ## Client
 
-Étant 2 passionnés d'informatique, Maximilien Lambert et moi-même (Mathias Gassmann) aimerions ouvrir notre propre magasin d'informatique à la fin de notre bachelier à l'EPHEC. Dans le cadre de ce projet, nous avons donc décidé de développer une application web pouvant répondre aux futurs besoins de notre magasin. 
+Étant deux passionnés d'informatique, Maximilien Lambert et moi-même (Mathias Gassmann) aimerions ouvrir notre propre magasin d'informatique à la fin de notre bachelier à l'EPHEC. Dans le cadre de ce projet, nous avons donc décidé de développer une application web pouvant répondre aux futurs besoins de notre magasin. 
 
 ## Besoins
 
