@@ -19,3 +19,6 @@ Les tests effectués sont :
 8) Si une adresse "email" non valide est entrée, un erreur apparaît
 
 Pour chacun de ces tests, on remplit les éléments nous intéressant, on "submit" le "form" et on vérifie les événements qui suivent le "submit", à savoir qu'une erreur apparaît sur l'écran afin d'expliquer l'erreur qui est survenue.
+
+
+![Tests](https://i.imgur.com/r3mQ591.jpg)
