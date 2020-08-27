@@ -11,5 +11,6 @@ Aspects de sécurité mis en place dans notre projet :
     * **3000 :** Permet d'accéder à notre serveur web API  
     * **80 :** Permet d'accéder à notre application web (**Logistick.be**)
 
-* Nous ne gardons pas les mots de passes des utilisateurs en clair. Lorsqu'un nouveau mot de passe est enregistré dans la base de données, il passe d'abord par une fonction de hashage, via Bcrypt.
+* Sécurité des mots de passes. Il est important de ne jamais stocker les mots de passes en clairs sur une base de données. C'est pourquoi nous utilisons "Bcrypt" pour hasher nos mots de passes. Bcrypt est un bon choix, car il rajoute au hashage un "salt", ce qui protège des "Rainbow Tables".
+
 
