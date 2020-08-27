@@ -1,4 +1,4 @@
-#Aspects de sécurité mis en place dans notre projet
+# Aspects de sécurité mis en place dans notre projet
 
 ## Sécurité mise en place niveau serveur
 * Réflexion sur le hardening du serveur : 
