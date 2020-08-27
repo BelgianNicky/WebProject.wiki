@@ -1,6 +1,7 @@
 #Aspects de sécurité mis en place dans notre projet
 
-## Sécurité mise en place sur notre VPS : 
+## Sécurité mise en place sur notre VPS
+  * Le vps est à jour
   * Désactivation de l'accès au serveur via l'utilisateur root
   * Installation et configuration de Fail2ban
   * Désactivation de l'authentification par mot de passe
@@ -17,3 +18,4 @@
 * Pour la protection de la base de données, nous avons créé des users spéficiques avec des droits adaptés. Celle-ci n'est pas accessible depuis l'extérieur.
 
 ## Sécurité niveau logiciel
+* Les frameworks utilisés sont à jour. Les librairies tel que Axios sont elles aussi à jour.
