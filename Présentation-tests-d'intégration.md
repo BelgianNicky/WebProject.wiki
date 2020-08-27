@@ -56,7 +56,8 @@ Voici une liste exhaustive des tests réalisés :
   * Renvoie tous les produits:
     * Aucune
     * _1er test_ : **TRUE** car le status code vaut 200
-  * Renvoie tous les produits sur base d'un typeId
+  * Renvoie tous les produits sur base d'un typeId:
+    * _Valeurs entrées_ : une query dans l'url : ?typeId=2
     * _1er test_ : **TRUE** car le status code vaut 200
     * _2ème test_ : **FALSE** car il n'y a pas eu d'erreur dans la recherche des produits
 ![Récupérer tous les produits sur base d'un typeId](https://i.imgur.com/Nc5B1SW.png)
