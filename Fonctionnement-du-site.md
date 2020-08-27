@@ -1,4 +1,4 @@
-# Notre site pour un utilisateur
+# Notre site du point de vue de l'utilisateur
 
 Le site est divisé en deux parties distinctes :
 
