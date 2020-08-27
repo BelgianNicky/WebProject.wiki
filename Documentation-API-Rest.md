@@ -76,7 +76,7 @@
        * SOIT **"Pani_prod was updated successfully."** : l'enregistrement lié à la paire panierId/produitId a été mise à jour (la quantité a été incrémentée de 1 et le montant total a été augmentée de 1 fois sa valeur unitaire)  
        * SOIT **"Some error occurred while creating the pani_prod"** : l'enregistrement lié à la paire panierId/produitId n'a pas pu être créée.
     * **Exemple** : 
-![crée pani_prod](https://user-images.githubusercontent.com/43479118/91101345-22516100-e667-11ea-912c-042f5f7f9489.png)
+![crée pani_prod](blob:https://imgur.com/4a3ac693-c5bd-409c-adcc-2bdc501da4c7)
 
 ### DELETE http://51.210.149.38:3000/api/pani_prod
   * _Description_ : Permet de supprimer un produit du panier d'un utilisateur
