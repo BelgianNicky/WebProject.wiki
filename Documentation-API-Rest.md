@@ -65,6 +65,19 @@
     * **Exemple** : 
 ![Permet de récupérer tous les produits liés au panier d'un utilisateur](https://user-images.githubusercontent.com/43479118/91100328-457b1100-e665-11ea-9bb5-7210092f86a1.png)
 
+### POST http://51.210.149.38:3000/api/pani_prod
+  * _Description_ : Permet d'ajouter un nouvel enregistrement contenant l'id produit passé en paramètre et l'id panier passé dans le body et le panier 
+                    est mis à jour. 
+  * _Valeurs d'entrées_ : 
+    * **Un body de 2 éléments** : l'id du panier et l'id du produit à ajouter dans le pani_prod
+    * **Exemple** : http://51.210.149.38:3000/api/pani_prod/
+  * _Valeurs de sortie_ : 
+    * **Un objet Json** avec un message contenant : 
+       * SOIT **"Pani_prod was updated successfully."** : l'enregistrement lié à la paire panierId/produitId a été mise à jour (la quantité a été incrémentée de 1 et le montant total a été augmentée de 1 fois sa valeur unitaire)  
+       * SOIT **"Some error occurred while creating the pani_prod"** : l'enregistrement lié à la paire panierId/produitId n'a pas pu être créée.
+    * **Exemple** : 
+![crée pani_prod](https://user-images.githubusercontent.com/43479118/91101345-22516100-e667-11ea-912c-042f5f7f9489.png)
+
 ### DELETE http://51.210.149.38:3000/api/pani_prod
   * _Description_ : Permet de supprimer un produit du panier d'un utilisateur
   * _Valeurs d'entrées_ : 
