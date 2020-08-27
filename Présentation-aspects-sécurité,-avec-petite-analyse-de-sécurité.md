@@ -13,4 +13,5 @@ Aspects de sécurité mis en place dans notre projet :
 
 * Sécurité des mots de passes. Il est important de ne jamais stocker les mots de passes en clairs sur une base de données. C'est pourquoi nous utilisons "Bcrypt" pour hasher nos mots de passes. Bcrypt est un bon choix, car il rajoute au hashage un "salt", ce qui protège des "Rainbow Tables".
 
+* Pour la protection de la base de données, nous avons créé des users spéficiques avec des droits adaptés. Celle-ci n'est pas accessible depuis l'extérieur.
 
