@@ -13,4 +13,4 @@ Notre application web devra répondre aux besoins suivants :
 - Permettre à nos utilisateurs de commander les produits qu'ils désirent acheter
 
 
-+ Fonctionnalité supplémentaire : Permettre à nos utilisateurs de créer un ordinateur sur mesure avec les composants PC disponibles dans notre magasin via une page "PC-sur-mesure" disponible sur notre site)
+- Fonctionnalité supplémentaire : Permettre à nos utilisateurs de créer un ordinateur sur mesure avec les composants PC disponibles dans notre magasin via une page "PC-sur-mesure" disponible sur notre site)
