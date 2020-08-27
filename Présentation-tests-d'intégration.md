@@ -52,7 +52,14 @@ Voici une liste exhaustive des tests réalisés :
     * _1er test_ : **TRUE** car le status code vaut 200
     * _2ème test_ : **TRUE** car le panier avec l'id 1 est renvoyé
 ![Récupérer le panier d'un utilisateur sur base de son id](https://user-images.githubusercontent.com/43479118/91069810-23b66580-e636-11ea-89cd-d97a685f086e.png)
-
+* Modèle **Produit** :
+  * Renvoie tous les produits:
+    * Aucune
+    * _1er test_ : **TRUE** car le status code vaut 200
+  * Renvoie tous les produits sur base d'un typeId
+    * _1er test_ : **TRUE** car le status code vaut 200
+    * _2ème test_ : **FALSE** car il n'y a pas eu d'erreur dans la recherche des produits
+![Récupérer tous les produits sur base d'un typeId](https://i.imgur.com/Nc5B1SW.png)
 * Modèle **Categorie** :
   * Renvoie toutes les catégories :
     * Aucune
