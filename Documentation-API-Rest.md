@@ -72,7 +72,7 @@
     * **Exemple** : http://51.210.149.38:3000/api/pani_prod/
   * _Valeurs de sortie_ : 
     * **Un objet Json** avec un message contenant : 
-       * SOIT **"Pani_prod was updated successfully."** : l'enregistrement lié à la paire panierId/produitId a été mise à jour (la quantité a été incrémentée de 1 et le montant total a été augmentée de 1 fois sa valeur unitaire)  
+       * SOIT **"Pani_prod was updated successfully."** : l'enregistrement lié à la paire panierId/produitId a été mise à jour (la quantité a été incrémentée de 1 et le montant total a été augmenté de 1 fois sa valeur unitaire)  
        * SOIT **"Some error occurred while creating the pani_prod"** : l'enregistrement lié à la paire panierId/produitId n'a pas pu être créée.
     * **Exemple** : 
 ![crée pani_prod](https://i.imgur.com/lmS1Syh.png)
