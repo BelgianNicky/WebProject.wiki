@@ -1,4 +1,4 @@
-Lien du site web : https://logistick.be/#/
+Lien du site web : http://logistick.be/#/
 
 Lien du Trello : https://trello.com/b/ZiBxYJjb/web-pctech
 
