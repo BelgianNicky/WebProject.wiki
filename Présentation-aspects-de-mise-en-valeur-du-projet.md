@@ -1,1 +1,1 @@
-.
+Nous n'avons pas d'aspects de mise en valeur du projet à présenter
